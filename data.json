@@ -1,0 +1,294 @@
+{
+  "platforms": {
+    "v2ex": {
+      "name": "V2EX 热门",
+      "updated_at": "2027-01-02T17:08:53Z",
+      "items": [
+        {
+          "title": "[免费送福利] GPT Astra 6.3 API 免费领取 $100 额度，邀请好友再赚 $100",
+          "url": "https://www.v2ex.com/t/1269448",
+          "hot": 65
+        },
+        {
+          "title": "一个自动标注难词的 实时翻译字幕 app，送兑换码",
+          "url": "https://www.v2ex.com/t/1269358",
+          "hot": 52
+        },
+        {
+          "title": "京东 app 遇到无限验证码弹窗,如何解决",
+          "url": "https://www.v2ex.com/t/1269361",
+          "hot": 37
+        },
+        {
+          "title": "想做跑付生意的人别相信 “国内大厂蒸馏”",
+          "url": "https://www.v2ex.com/t/1269386",
+          "hot": 33
+        },
+        {
+          "title": "不工作以后太无聊了怎么办",
+          "url": "https://www.v2ex.com/t/1269422",
+          "hot": 31
+        },
+        {
+          "title": "中国的泛互联网大中小知名厂，应该认真考虑做公共电子邮箱了",
+          "url": "https://www.v2ex.com/t/1269426",
+          "hot": 29
+        },
+        {
+          "title": "程序员转行教培怎么样？",
+          "url": "https://www.v2ex.com/t/1269400",
+          "hot": 26
+        },
+        {
+          "title": "8-Zip 比 7-zip 快一点",
+          "url": "https://www.v2ex.com/t/1269404",
+          "hot": 25
+        },
+        {
+          "title": "agy 又重置了，时间紧任务重",
+          "url": "https://www.v2ex.com/t/1269359",
+          "hot": 22
+        },
+        {
+          "title": "codex 额度消耗那么快吗",
+          "url": "https://www.v2ex.com/t/1269417",
+          "hot": 17
+        }
+      ]
+    },
+    "hupu": {
+      "name": "虎扑步行街",
+      "updated_at": null,
+      "items": [],
+      "error": "RuntimeError: all sources failed [hupu/huPu] | imsyy: ConnectionError: HTTPSConnectionPool(host='api-hot.imsyy.top', port=443): Max retries exceeded with url: /hupu (Caused by NameResolutionError(\"HTTPSConnection(host='api-hot.imsyy.top', port=443): Failed to resolve 'api-hot.imsyy.top' ([Errno -5] No address associated with hostname)\")) | vvhan: ConnectionError: HTTPSConnectionPool(host='api.vvhan.com', port=443): Max retries exceeded with url: /api/hotlist?type=huPu (Caused by NameResolutionError(\"HTTPSConnection(host='api.vvhan.com', port=443): Failed to resolve 'api.vvhan.com' ([Errno -2] Name or service not known)\"))"
+    },
+    "douyin": {
+      "name": "抖音热点",
+      "updated_at": null,
+      "items": [],
+      "error": "RuntimeError: all sources failed [douyin/douyinHot] | imsyy: ConnectionError: HTTPSConnectionPool(host='api-hot.imsyy.top', port=443): Max retries exceeded with url: /douyin (Caused by NameResolutionError(\"HTTPSConnection(host='api-hot.imsyy.top', port=443): Failed to resolve 'api-hot.imsyy.top' ([Errno -5] No address associated with hostname)\")) | vvhan: ConnectionError: HTTPSConnectionPool(host='api.vvhan.com', port=443): Max retries exceeded with url: /api/hotlist?type=douyinHot (Caused by NameResolutionError(\"HTTPSConnection(host='api.vvhan.com', port=443): Failed to resolve 'api.vvhan.com' ([Errno -2] Name or service not known)\"))"
+    },
+    "bilibili": {
+      "name": "B 站热门",
+      "updated_at": null,
+      "items": [],
+      "error": "RuntimeError: bilibili: __INITIAL_STATE__ not found in ranking HTML"
+    },
+    "toutiao": {
+      "name": "今日头条",
+      "updated_at": null,
+      "items": [],
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    "36kr": {
+      "name": "36 氪热榜",
+      "updated_at": "2027-01-02T17:09:01Z",
+      "items": [
+        {
+          "title": "连韦神都被 AI 逼急了，8 年心血 422 页论文紧急交卷，只因有人靠 AI 抢跑",
+          "url": "https://www.36kr.com/p/4138331240392196",
+          "hot": 38915
+        },
+        {
+          "title": "突发，Anthropic新规：今日起未满18岁禁用Claude",
+          "url": "https://www.36kr.com/p/4138259945448967",
+          "hot": 33479
+        },
+        {
+          "title": "美国最聪明的一批人，开始「抢着」来中国了",
+          "url": "https://www.36kr.com/p/4138269689128707",
+          "hot": 17455
+        },
+        {
+          "title": "2027年第一天，六家AI巨头迎来最严监管",
+          "url": "https://www.36kr.com/p/4138357135779590",
+          "hot": 13251
+        },
+        {
+          "title": "OpenAI 跨年夜最新研究：或许真的存在多元宇宙",
+          "url": "https://www.36kr.com/p/4138399774434050",
+          "hot": 12805
+        },
+        {
+          "title": "100多元的“显眼包”，成了“中产新宠”，有商家年入3亿",
+          "url": "https://www.36kr.com/p/4137561532360195",
+          "hot": 12173
+        },
+        {
+          "title": "AI「狂卷」，人类真的能「大睡」吗？",
+          "url": "https://www.36kr.com/p/4138428213995270",
+          "hot": 7499
+        },
+        {
+          "title": "产品观察丨做解压生意，AI按摩机器人已经在赚钱了",
+          "url": "https://www.36kr.com/p/4137839154292482",
+          "hot": 7415
+        },
+        {
+          "title": "新势力2026年交卷：零跑破百万，小鹏小米理想争第二",
+          "url": "https://www.36kr.com/p/4138450947909125",
+          "hot": 7353
+        },
+        {
+          "title": "读了这四本书，你更懂如何成为自己",
+          "url": "https://www.36kr.com/p/4138310668560133",
+          "hot": 7268
+        },
+        {
+          "title": "克服情绪惯性：如何放下某种情绪？",
+          "url": "https://www.36kr.com/p/3975582651674880",
+          "hot": 5990
+        },
+        {
+          "title": "求求各大APP的年终报告，不要再假装懂我",
+          "url": "https://www.36kr.com/p/4138286780540421",
+          "hot": 5628
+        },
+        {
+          "title": "东外39MALL开业实探：老东直门的新商业，究竟怎么样？",
+          "url": "https://www.36kr.com/p/4138199946176261",
+          "hot": 3403
+        }
+      ]
+    },
+    "sspai": {
+      "name": "少数派",
+      "updated_at": "2027-01-02T17:09:04Z",
+      "items": [
+        {
+          "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+          "url": "https://sspai.com/post/122084",
+          "hot": 17
+        },
+        {
+          "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+          "url": "https://sspai.com/post/121770",
+          "hot": 24
+        },
+        {
+          "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+          "url": "https://sspai.com/post/121876",
+          "hot": 7
+        },
+        {
+          "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+          "url": "https://sspai.com/post/121846",
+          "hot": 14
+        },
+        {
+          "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+          "url": "https://sspai.com/post/121807",
+          "hot": 5
+        },
+        {
+          "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+          "url": "https://sspai.com/post/121517",
+          "hot": 31
+        },
+        {
+          "title": "派评 | 近期值得关注的 App",
+          "url": "https://sspai.com/post/121804",
+          "hot": 28
+        },
+        {
+          "title": "教育的新目标，绝不是换套题来做",
+          "url": "https://sspai.com/post/121710",
+          "hot": 35
+        },
+        {
+          "title": "99 元，给新的一年留一点惊喜",
+          "url": "https://sspai.com/post/121563",
+          "hot": 33
+        },
+        {
+          "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+          "url": "https://sspai.com/post/121562",
+          "hot": 9
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 10 部作品",
+          "url": "https://sspai.com/post/121577",
+          "hot": 14
+        },
+        {
+          "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+          "url": "https://sspai.com/post/121353",
+          "hot": 48
+        },
+        {
+          "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+          "url": "https://sspai.com/post/121231",
+          "hot": 98
+        },
+        {
+          "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+          "url": "https://sspai.com/post/121329",
+          "hot": 63
+        },
+        {
+          "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+          "url": "https://sspai.com/post/121442",
+          "hot": 65
+        },
+        {
+          "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+          "url": "https://sspai.com/post/119962",
+          "hot": 14
+        },
+        {
+          "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+          "url": "https://sspai.com/post/121233",
+          "hot": 18
+        },
+        {
+          "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+          "url": "https://sspai.com/post/121230",
+          "hot": 6
+        },
+        {
+          "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+          "url": "https://sspai.com/post/119597",
+          "hot": 15
+        },
+        {
+          "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+          "url": "https://sspai.com/post/120416",
+          "hot": 47
+        }
+      ]
+    },
+    "zhihu": {
+      "name": "知乎热榜",
+      "updated_at": null,
+      "items": [],
+      "error": "RuntimeError: all sources failed [zhihu/zhihuHot] | direct: HTTPError: 403 Client Error: Forbidden for url: https://www.zhihu.com/billboard | imsyy: ConnectionError: HTTPSConnectionPool(host='api-hot.imsyy.top', port=443): Max retries exceeded with url: /zhihu (Caused by NameResolutionError(\"HTTPSConnection(host='api-hot.imsyy.top', port=443): Failed to resolve 'api-hot.imsyy.top' ([Errno -5] No address associated with hostname)\")) | vvhan: ConnectionError: HTTPSConnectionPool(host='api.vvhan.com', port=443): Max retries exceeded with url: /api/hotlist?type=zhihuHot (Caused by NameResolutionError(\"HTTPSConnection(host='api.vvhan.com', port=443): Failed to resolve 'api.vvhan.com' ([Errno -2] Name or service not known)\"))"
+    },
+    "douban": {
+      "name": "豆瓣热映",
+      "updated_at": null,
+      "items": [],
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    "baidu": {
+      "name": "百度热搜",
+      "updated_at": null,
+      "items": [],
+      "error": "RuntimeError: baidu: s-data comment not found"
+    },
+    "weibo": {
+      "name": "微博热搜",
+      "updated_at": null,
+      "items": [],
+      "error": "RuntimeError: all sources failed [weibo/wbHot] | direct: RuntimeError: weibo: empty card_group | imsyy: ConnectionError: HTTPSConnectionPool(host='api-hot.imsyy.top', port=443): Max retries exceeded with url: /weibo (Caused by NameResolutionError(\"HTTPSConnection(host='api-hot.imsyy.top', port=443): Failed to resolve 'api-hot.imsyy.top' ([Errno -5] No address associated with hostname)\")) | vvhan: ConnectionError: HTTPSConnectionPool(host='api.vvhan.com', port=443): Max retries exceeded with url: /api/hotlist?type=wbHot (Caused by NameResolutionError(\"HTTPSConnection(host='api.vvhan.com', port=443): Failed to resolve 'api.vvhan.com' ([Errno -2] Name or service not known)\"))"
+    },
+    "ithome": {
+      "name": "IT 之家",
+      "updated_at": null,
+      "items": [],
+      "error": "RuntimeError: all sources failed [ithome/itHome] | direct: RuntimeError: ithome: HTML 解析 0 条 | imsyy: ConnectionError: HTTPSConnectionPool(host='api-hot.imsyy.top', port=443): Max retries exceeded with url: /ithome (Caused by NameResolutionError(\"HTTPSConnection(host='api-hot.imsyy.top', port=443): Failed to resolve 'api-hot.imsyy.top' ([Errno -5] No address associated with hostname)\")) | vvhan: ConnectionError: HTTPSConnectionPool(host='api.vvhan.com', port=443): Max retries exceeded with url: /api/hotlist?type=itHome (Caused by NameResolutionError(\"HTTPSConnection(host='api.vvhan.com', port=443): Failed to resolve 'api.vvhan.com' ([Errno -2] Name or service not known)\"))"
+    }
+  },
+  "version": 1,
+  "updated_at": "2027-01-02T17:09:09Z",
+  "summary": "3/12 platforms fresh; 9 fell back to last-good"
+}
